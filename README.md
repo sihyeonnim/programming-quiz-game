@@ -68,10 +68,11 @@ Clone the repository.
 git clone https://github.com/sihyeonnim/programming-quiz-game.git
 cd programming-quiz-game
 ```
-
+Buile the game then, 
 Run the game.
 
 ```bash
+dotnet build
 dotnet run
 ```
 

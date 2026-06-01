@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>QuizGame</RootNamespace>
+    <LangVersion>preview</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src/Types.fs" />
+    <Compile Include="src/QuizData.fs" />
+    <Compile Include="src/GameLogic.fs" />
+    <Compile Include="src/Renderer.fs" />
+    <Compile Include="src/Input.fs" />
+    <Compile Include="src/GameState.fs" />
+    <Compile Include="src/Program.fs" />
+  </ItemGroup>
+
+
+</Project>
